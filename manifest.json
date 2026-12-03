@@ -1,0 +1,19 @@
+
+{
+  "name": "FitTrack Workout App",
+  "short_name": "FitTrack",
+  "description": "Personal workout and posture tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
